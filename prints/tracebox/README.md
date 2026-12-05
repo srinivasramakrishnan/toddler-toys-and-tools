@@ -1,8 +1,8 @@
 # TraceBox — Modular Alphabet Tracing Boards
 
-> 9-plate developmental OT alphabet tracing system for toddlers using chunky washable markers.
+> 11-plate developmental OT alphabet tracing system for toddlers using chunky washable markers.
 
-**Category:** `literacy` | **Version:** `v1.0.0` | **MakerWorld:** [View on MakerWorld](https://makerworld.com/en/models/3728926-tracebox) | **Instagram:** [Reel — TraceBox Name Board](https://www.instagram.com/reel/DgeLjFZC36R/)
+**Category:** `literacy` | **Version:** `v1.1.0` | **MakerWorld:** [View on MakerWorld](https://makerworld.com/en/models/3728926-tracebox) | **Instagram:** [Reel — TraceBox Name Board](https://www.instagram.com/reel/DgeLjFZC36R/)
 
 ![TraceBox — Modular Alphabet Tracing Boards](images/cover_4x3.jpg)
 
@@ -10,7 +10,7 @@
 
 | File | Size | Notes |
 | --- | --- | --- |
-| [`TraceBox_x2d_9plates.3mf`](./TraceBox_x2d_9plates.3mf) | 24.4 MB | 9-plate Bambu Lab X2D layout covering full A–Z in OT stroke order + freehand plate. |
+| [`TraceBox.3mf`](./TraceBox.3mf) | 30.7 MB | 11-plate Bambu Lab X2D layout covering full A–Z in OT stroke order + freehand plate + JACK and CLAY name plates. |
 
 ## Details & Print Notes
 
@@ -72,4 +72,5 @@ If your little one enjoys TraceBox, a **like, download, or boost** helps me keep
 
 ## Changelog
 
+- **v1.1.0** (2026-12-04) — Renamed to TraceBox.3mf and added JACK and CLAY custom name plates (11 plates total).
 - **v1.0.0** (2026-12-01) — Initial 9-plate X2D release with tested groove tolerances and staggered file tabs.
