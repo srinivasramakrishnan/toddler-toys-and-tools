@@ -12,6 +12,10 @@
 | --- | --- | --- |
 | [`TraceBox.3mf`](./TraceBox.3mf) | 30.7 MB | 11-plate Bambu Lab X2D layout covering full A–Z in OT stroke order + freehand plate + JACK and CLAY name plates. |
 
+## Want a Custom Name Plate?
+
+Use the [**Custom TraceBox Name Plate Generator**](../../skills/custom-tracebox/) skill (works in Claude, Gemini, Antigravity, Cursor, Codex, or standalone Python + OpenSCAD) — Generate a custom 2-color TraceBox `.3mf` name tracing plate for any 1–4 letter name (A–Z) in Claude, Gemini, Antigravity, Cursor, Codex, or standalone Python + OpenSCAD.
+
 ## Details & Print Notes
 
 ## TraceBox — Modular Toddler Alphabet Tracing Boards (A–Z, 9-Plate Set)
